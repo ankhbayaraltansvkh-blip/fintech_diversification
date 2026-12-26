@@ -1,6 +1,8 @@
 # Do European fintech stocks diversify a traditional portfolio?
 
-## Short answer: not in this test. I replaced 10% of a STOXX Europe 600 fund with Adyen, Nexi or Wise. Replacing with Nexi and Adyen raised the volatility from 14.5% to 15.3% and 16.3%, respectively. Replacing with Wise raised the volatility to 15.3%, while only slightly improving the return.
+## Short answer:
+Not in this test. I replaced 10% of a STOXX Europe 600 fund with Adyen, Nexi or Wise. Replacing with Nexi and Adyen raised the volatility from 14.5% to 15.3% and 16.3%, respectively. Replacing with Wise raised the volatility to 15.3%, while only slightly improving the return.
+![Risk vs return](chart4_risk_return.png)
 
 ## Data and method
     Source: Yahoo Finance, downloaded with yfinance
@@ -21,8 +23,12 @@
 | Europe fund | 9.79 | 14.54 | 5.26 |
 | FTSE MIB | ≈ 14 | ≈ 19 | 6.95 |
 
+![Price performance](chart1_performance.png)
+
 ## 2. Risk changed a lot over time
 The fintech stocks were more volatile than the benchmarks for most of the period. Adyen stood out: its 60-day volatility went above 100% for a short time in late 2023.
+
+![Rolling volatility](chart3_rolling_volatility.png)
 
 ## 3. Correlations were moderate
 | Stock | With Europe fund | With FTSE MIB |
@@ -30,6 +36,8 @@ The fintech stocks were more volatile than the benchmarks for most of the period
 | Adyen | 0.50 | 0.43 |
 | Nexi | 0.52 | 0.52 |
 | Wise | 0.42 | 0.39 |
+
+![Correlation](chart2_correlation.png)
 
 Wise had the weakest link to both benchmarks. The two benchmarks moved closely together (0.89).
 
@@ -55,11 +63,16 @@ Wise is priced in British pence, and the GBP/EUR exchange rate is ignored.
 Correlations change over time and may differ with weekly or monthly returns.
 
 ## Files and how to run
-fintech_diversification.ipynb: the analysis
-fintech_results.xlsx: results for stocks, correlations and portfolios
+
+- `fintech_diversification.ipynb`: the analysis
+- `fintech_results.xlsx`: the results
+
+```
 pip install yfinance pandas numpy matplotlib openpyxl
+```
 
 Open the notebook in Jupyter and run all cells.
 
-Disclaimer
-Past data is not a forecast. This is an educational analysis.
+## Disclaimer
+
+Past data is not a forecast. This is an educational analysis, not investment advice.
